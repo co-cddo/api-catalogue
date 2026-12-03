@@ -63,8 +63,8 @@ GEM
       ffi (>= 1.15.0)
     eventmachine (1.2.7)
     execjs (2.8.1)
-    factory_bot (6.5.0)
-      activesupport (>= 5.0.0)
+    factory_bot (6.7.0)
+      activesupport (>= 7.0.0)
     fast_blank (1.0.1)
     fastimage (2.2.6)
     ffi (1.17.2-aarch64-linux-musl)
@@ -103,6 +103,7 @@ GEM
     listen (3.8.0)
       rb-fsevent (~> 0.10, >= 0.10.3)
       rb-inotify (~> 0.9, >= 0.9.10)
+    logger (1.7.0)
     memoist (0.16.2)
     method_source (1.1.0)
     metrics (0.12.2)
@@ -296,6 +297,7 @@ DEPENDENCIES
   csv
   factory_bot
   html-proofer
+  logger
   middleman (~> 4.5)
   middleman-autoprefixer
   middleman-compass
