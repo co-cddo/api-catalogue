@@ -2,7 +2,7 @@
 
 This API catalogue is for central government and local government APIs.
 
-If you're working on an API that publishes open data or connects government with other organisations, industry or consumers, we’d like to invite you to publish details of it in this catalogue. You can publish details of your API by submitting a [GitHub Issue](https://github.com/co-cddo/api-catalogue/issues).
+If you are working on an API that publishes open data or connects government with other organisations, industry or consumers, we’d like to invite you to publish details of it in this catalogue. You can publish details of your API by submitting a [GitHub Issue](https://github.com/co-cddo/api-catalogue/issues).
 
 Collecting a list of government APIs will help us understand:
 
@@ -30,8 +30,4 @@ licence.
 
 ## Data sources
 
-Note that data used to generate the catalogue is mainly held in a local CSV file: data/catalogue.csv.
-
-However, additional data is pulled from https://github.com/co-cddo/api-catalogue-data-source as JSON. For convenience, this additional
-data has been extracted into a local CSV file data/catalogue-from-json-source.csv to make it easier to compare or combine with the data
-in catalogue.csv.
+The data used to generate the catalogue is held in a local CSV file: data/catalogue.csv.

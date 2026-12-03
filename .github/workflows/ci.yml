@@ -14,16 +14,16 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
 
-      - uses: ruby/setup-ruby@868b3f088412f139260f27f5b148179b9dd6b008
+      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           bundler-cache: true
 
-      - uses: actions/setup-node@cdca7365b2dadb8aad0a33bc7601856ffabcc48e
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '16'
 
       - name: Cache node modules
-        uses: actions/cache@1bd1e32a3bdc45362d1e726936510720a7c30a57
+        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
         env:
           cache-name: cache-node-modules
         with:
@@ -63,12 +63,12 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
 
-      - uses: ruby/setup-ruby@868b3f088412f139260f27f5b148179b9dd6b008
+      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           bundler-cache: true
 
       - name: Download built site
-        uses: actions/download-artifact@fa0a91b85d4f404e444e00e005971372dc801d16
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           name: site
           path: build
@@ -85,12 +85,12 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
 
-      - uses: ruby/setup-ruby@868b3f088412f139260f27f5b148179b9dd6b008
+      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           bundler-cache: true
 
       - name: Download built site
-        uses: actions/download-artifact@fa0a91b85d4f404e444e00e005971372dc801d16
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           name: site
           path: build
