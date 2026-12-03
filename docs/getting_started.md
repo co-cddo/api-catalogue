@@ -9,6 +9,8 @@ Pages describing the APIs are dynamically generated from the following CSV files
 - `data/organisation.csv` details the Organisations / Departments
 - `data/catalogue.csv` details the APIs
 
+If you need to add or update multiple APIs at once, see [Submitting a bulk update](./bulk_update.md).
+
 Content for other pages is based on Markdown files located in the `source`
 directory.
 
@@ -73,11 +75,3 @@ request is merged it'll be published automatically. See the
 [ruby-version]: ../.ruby-version
 [pull-request]: https://gds-way.cloudapps.digital/standards/pull-requests.html
 [deployment]: ./deployment.md
-
-## Scorecard action
-
-Note that there is a scorecard action. This relies on a token to access parts of
-the repository. The token expires periodically.
-
-See the [scorecard-action README](https://github.com/ossf/scorecard-action#authentication-with-fine-grained-pat-optional)
-for instructions on updated the token.
