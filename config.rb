@@ -1,3 +1,4 @@
+require "logger"
 require "lib/api_catalogue_overview"
 require "lib/api_catalogue"
 require "lib/dashboard_stats"
