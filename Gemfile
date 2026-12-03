@@ -29,6 +29,7 @@ end
 
 # From tech-docs-gem - to be revised
 gem "activesupport"
+gem "logger"
 gem "base64"
 gem "csv"
 gem "middleman", "~> 4.5"
