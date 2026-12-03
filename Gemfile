@@ -43,7 +43,7 @@ gem "net-http"
 gem "redcarpet"
 gem "sass"
 gem "singleton"
-gem "sprockets"
+gem "sprockets", "~> 3.0"
 
 gem "builder", "~> 3.3"
 gem "html-proofer"

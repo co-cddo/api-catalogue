@@ -8,7 +8,7 @@ COPY package.json package-lock.json /app/
 RUN npm install
 
 COPY Gemfile* /app/
-RUN gem install bundler:1.17.2 && bundle install --jobs=4 --retry=3
+RUN bundle install --jobs=4 --retry=3
 
 COPY . /app
 
