@@ -29,9 +29,9 @@ end
 
 # From tech-docs-gem - to be revised
 gem "activesupport"
-gem "logger"
 gem "base64"
 gem "csv"
+gem "logger"
 gem "middleman", "~> 4.5"
 gem "middleman-autoprefixer"
 gem "middleman-compass"
