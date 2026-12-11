@@ -324,6 +324,7 @@ DEPENDENCIES
   singleton
   sprockets
   tzinfo-data
+  uglifier
   wdm (~> 0.1.0)
   webmock
 
