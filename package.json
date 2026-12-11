@@ -10,10 +10,13 @@
     "jquery": "^3",
     "lodash": "^4.17.21",
     "mark.js": "^8.11.1",
-    "tablesort": "^5.2.1"
+    "tablesort": "^5.7.1"
   },
   "devDependencies": {
     "standard": "^17.1.2"
+  },
+  "overrides": {
+    "rimraf": "^5.0.0"
   },
   "standard": {
     "globals": [
