@@ -11,6 +11,7 @@ require "middleman-autoprefixer"
 require "middleman-sprockets"
 require "middleman-livereload"
 require "middleman-search"
+require "uglifier"
 
 require "active_support/all"
 
@@ -43,7 +44,9 @@ end
 
 configure :build do
   activate :autoprefixer
-  activate :minify_javascript, ignore: ["/raw_assets/*"]
+  activate :minify_javascript,
+           ignore: ["/raw_assets/*"],
+           compressor: Uglifier.new(harmony: true)
 end
 
 config_file = ENV.fetch("CONFIG_FILE", "config/tech-docs.yml")

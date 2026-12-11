@@ -44,6 +44,7 @@ gem "redcarpet"
 gem "sass"
 gem "singleton"
 gem "sprockets"
+gem "uglifier"
 
 gem "builder", "~> 3.3"
 gem "html-proofer"
