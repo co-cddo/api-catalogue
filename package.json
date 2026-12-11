@@ -1,6 +1,8 @@
 {
   "private": true,
   "name": "api-catalogue",
+  "//": " The dependency govuk-frontend is pinned to 4.10.1 because v5+ requires Dart Sass (incompatible with Ruby sassc),",
+  "//": "thus a further upgradfe would require complete migration to Dart.",
   "license": "MIT",
   "scripts": {
     "lint": "standard"
