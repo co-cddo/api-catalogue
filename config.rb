@@ -48,6 +48,10 @@ end
 
 config_file = ENV.fetch("CONFIG_FILE", "config/tech-docs.yml")
 config[:tech_docs] = YAML.load_file(config_file).with_indifferent_access
+if (preview_base_path = ENV["PR_PREVIEW_BASE_PATH"])
+  set :http_prefix, preview_base_path
+  config[:tech_docs][:service_link] = "/"
+end
 activate :unique_identifier
 
 redirect "security.txt/index.html", to: "https://vdp.cabinetoffice.gov.uk/.well-known/security.txt"
