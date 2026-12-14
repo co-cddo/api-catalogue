@@ -13,10 +13,12 @@ on:
       - synchronize
       - closed
     paths:
+      - '.github/workflows/**'
       - 'source/**'
       - 'data/**'
       - 'lib/**'
       - 'helpers/**'
+      - 'Dockerfile'
       - 'config.rb'
       - 'Gemfile'
       - 'Gemfile.lock'
@@ -39,6 +41,8 @@ jobs:
     steps:
       - name: Checkout pull request
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
 
       - name: Set up Ruby
         if: github.event.action != 'closed'
@@ -61,7 +65,7 @@ jobs:
         run: bundle exec rake build
 
       - name: Deploy / remove preview
-        uses: rossjrw/pr-preview-action@ffa7509e91a3ec8dfc2e5536c4d5c1acdf7a6de9
+        uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976
         with:
           source-dir: ./build/
           preview-branch: gh-pages
