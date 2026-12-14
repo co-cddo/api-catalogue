@@ -1,5 +1,7 @@
 module UrlHelpers
 module_function
+require "cgi"
+
 
   def organisation_path(organisation)
     "/#{organisation.slug}/index.html"
