@@ -1,4 +1,5 @@
 require "url_helpers"
+require "cgi"
 
 RSpec::Matchers.define :have_same_querystring do |expected|
   match do |actual|
