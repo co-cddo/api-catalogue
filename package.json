@@ -11,7 +11,7 @@
     "jquery": "^3",
     "lodash": "^4.17.21",
     "mark.js": "^8.11.1",
-    "tablesort": "^5.7.1"
+    "tablesort": "^5.8.0"
   },
   "devDependencies": {
     "standard": "^17.1.2"
