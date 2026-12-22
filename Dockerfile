@@ -1,4 +1,4 @@
-FROM ruby:3.4.3-alpine
+FROM ruby:4.0.10-alpine
 WORKDIR /app
 
 COPY zscaler-ca.crt /usr/local/share/ca-certificates/zscaler-ca.crt
