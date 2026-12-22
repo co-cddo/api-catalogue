@@ -1,6 +1,10 @@
 FROM ruby:3.4.3-alpine
 WORKDIR /app
 
+COPY zscaler-ca.crt /usr/local/share/ca-certificates/zscaler-ca.crt
+RUN cat /usr/local/share/ca-certificates/zscaler-ca.crt >> /etc/ssl/certs/ca-certificates.crt \
+    && cat /usr/local/share/ca-certificates/zscaler-ca.crt >> /etc/ssl/cert.pem
+
 RUN apk add --no-cache build-base nodejs npm
 RUN apk --no-cache add curl
 
