@@ -1,3 +1,4 @@
+require "cgi"
 module UrlHelpers
 module_function
 
