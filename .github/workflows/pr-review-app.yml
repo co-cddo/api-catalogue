@@ -46,7 +46,7 @@ jobs:
 
       - name: Set up Ruby
         if: github.event.action != 'closed'
-        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7
+        uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e
         with:
           bundler-cache: true
 
